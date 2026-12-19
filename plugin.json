@@ -1,0 +1,14 @@
+{
+  "name": "dsh-monitor",
+  "displayName": "子代理实时监控",
+  "version": "1.0.0",
+  "description": "在 Antigravity 右侧面板实时监控 DeepSeek Harness (dsh) 的执行轨迹：自动追踪所有 dsh 会话与 headless 编排任务，实时展示思考过程、工具调用与输出、TODO 进度、Token 与 KV Cache 命中率。",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/MrChoy24/agy-subagent-monitor",
+  "repository": "https://github.com/MrChoy24/agy-subagent-monitor",
+  "suggestedPrompts": [
+    "打开 子代理实时监控 面板查看当前任务进度",
+    "派发一个只读调研任务给 dsh 并在右侧面板实时跟踪",
+    "回看最近一次 dsh Builder 与 Verifier 的执行轨迹"
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+builder-config.json
+*.log
+*.bak
+*.bak-*
+*.tmp
+*.zstd
+*.ndjson
+.DS_Store
+Thumbs.db
